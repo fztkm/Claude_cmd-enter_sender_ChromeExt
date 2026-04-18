@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Enter Key Fix",
+  "version": "1.0.0",
+  "description": "claude.aiでEnterキーを改行に、Ctrl/Cmd+Enterで送信に変更します。日本語IMEの誤送信対策。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
